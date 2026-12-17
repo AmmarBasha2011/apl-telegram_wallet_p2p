@@ -1,0 +1,20 @@
+{
+  "name": "telegram_wallet_p2p",
+  "package": "telegram-wallet-p2p",
+  "version": "1.0.0",
+  "title": "مكتبة telegram_wallet_p2p للغة APL",
+  "description": "مكتبة telegram_wallet_p2p للغة APL. كلمات عربية للغة APL تلف حزمة telegram_wallet_p2p.",
+  "entry": "telegram_wallet_p2p_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telegram-wallet-p2p"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "telegram_wallet_p2p"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-telegram_wallet_p2p"
+}
