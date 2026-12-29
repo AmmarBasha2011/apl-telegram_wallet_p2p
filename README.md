@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة telegram_wallet_p2p للغة APL
 
 مكتبة telegram_wallet_p2p للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `telegram_wallet_p2p`.
